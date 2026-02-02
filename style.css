@@ -1,0 +1,50 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+body
+    {
+    line-height: 1.6;
+    background-color: rgb(218, 236, 238);
+
+}
+header{
+    background: skyblue;
+    color: aliceblue;
+    padding: 20px;
+    text-align: center;
+
+}
+nav a{
+    text-decoration: none;
+    margin: 0 15px;
+}
+nav a:hover{
+    color: aliceblue;
+    
+}
+#about img {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border:3px solid #afd8b4e8;
+    margin: 20px 20px;
+}
+div{
+    margin-left: 30px;
+
+}
+.projects{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 90%;
+}
+.pproject card{
+    background-color: aliceblue;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px ;
+}
